@@ -9,7 +9,7 @@ export const INDEX_PATH = './data/thinking/index.json'
 export const SAMPLE_DIR = './data/thinking/sample'
 export const DEV_INDEX_PATH = './data/thinking/index.dev.json'
 
-export type ThinkingRefType = 'watched' | 'reading' | 'quote' | 'link' | 'music' | 'repo'
+export type ThinkingRefType = 'watched' | 'reading' | 'played' | 'link' | 'music' | 'repo'
 
 export interface ThinkingRef {
   type: ThinkingRefType
@@ -22,7 +22,6 @@ export interface ThinkingRef {
   stars?: number
   description?: string
   cover?: string
-  quote?: string
 }
 
 export interface ThinkingEntry {
@@ -62,7 +61,7 @@ export function normalizeEntry(entry: ThinkingEntry): ThinkingEntry {
   if (entry.images?.length)
     normalized.images = [...entry.images]
   if (entry.ref?.url) {
-    const { type, url, title, subtitle, rating, stars, description, cover, quote } = entry.ref
+    const { type, url, title, subtitle, rating, stars, description, cover } = entry.ref
     normalized.ref = {
       type,
       url,
@@ -72,7 +71,6 @@ export function normalizeEntry(entry: ThinkingEntry): ThinkingEntry {
       ...(typeof stars === 'number' ? { stars } : {}),
       ...(description ? { description } : {}),
       ...(cover ? { cover } : {}),
-      ...(quote ? { quote } : {}),
     }
   }
   return normalized

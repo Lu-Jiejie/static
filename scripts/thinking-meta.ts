@@ -35,6 +35,8 @@ function defaultType(hostname: string): ThinkingRefType {
     return 'music'
   if (host.endsWith('github.com'))
     return 'repo'
+  if (host.endsWith('steampowered.com'))
+    return 'played'
   return 'link'
 }
 
@@ -197,6 +199,85 @@ async function tiebaMeta(url: string): Promise<Partial<ThinkingRef>> {
   }
 }
 
+// 商店页的 header.jpg 只有 460 宽，铺开就糊；库里的竖版封面 600×900 又清楚又是 2:3，正好跟豆瓣海报同规格
+async function steamImageExists(url: string) {
+  try {
+    const res = await axios.head(url, { timeout: 8_000, validateStatus: () => true })
+    return res.status === 200
+  }
+  catch {
+    return false
+  }
+}
+
+async function bestSteamCover(header: string | undefined) {
+  if (!header)
+    return undefined
+  for (const name of ['library_600x900.jpg', 'capsule_616x353.jpg']) {
+    const url = header.replace(/header\.jpg/, name)
+    if (url !== header && await steamImageExists(url))
+      return url
+  }
+  return header
+}
+
+// Steam 商店页是 JS 渲染的空壳，appdetails 接口免登录、免 key，还自带头图和简介
+async function steamMeta(url: string): Promise<Partial<ThinkingRef>> {
+  const appid = url.match(/\/app\/(\d+)/)?.[1]
+  if (!appid)
+    return {}
+  const res = await axios.get(`https://store.steampowered.com/api/appdetails?appids=${appid}&l=schinese&cc=cn`, {
+    timeout: 12_000,
+  })
+  const data = res.data?.[appid]?.data
+  if (!data)
+    return {}
+  const kinds: Record<string, string> = { game: '游戏', dlc: '扩展包', demo: '试玩版', music: '原声' }
+  const year = data.release_date?.date?.match(/\d{4}/)?.[0]
+  return {
+    title: data.name,
+    subtitle: [kinds[data.type] ?? '游戏', data.genres?.[0]?.description, data.release_date?.coming_soon ? '即将推出' : year]
+      .filter(Boolean)
+      .join(' · '),
+    description: truncate(data.short_description, 110),
+    cover: await bestSteamCover(data.header_image),
+  }
+}
+
+// 维基百科的 og:title 一律带「- 维基百科，自由的百科全书」，走 API 能拿到干净标题和首段。
+// 注意两点：API 对通用浏览器 UA 直接回 429，必须报一个能联系到人的 UA；
+// REST 的 summary 用 Accept-Language 决定变体，一次请求同时给出简体标题、短描述和首段
+const WIKI_UA = 'Lu-Jiejie/blog thinking (+https://github.com/Lu-Jiejie)'
+
+// REST 的首段会在标点两侧留空格，中文排版不需要
+const CJK_SPACE = /\s+(?=[\u3000-\u303F\uFF00-\uFFEF])|(?<=[\u3000-\u303F\uFF00-\uFFEF])\s+/g
+
+async function wikipediaMeta(url: string): Promise<Partial<ThinkingRef>> {
+  const parsed = new URL(url)
+  const raw = decodeURIComponent(parsed.pathname.replace(/^\/wiki\//, '')).replace(/_/g, ' ')
+  if (!raw)
+    return {}
+  const isZh = parsed.hostname.startsWith('zh.')
+  const res = await axios.get(`https://${parsed.hostname}/api/rest_v1/page/summary/${encodeURIComponent(raw)}`, {
+    headers: {
+      'User-Agent': WIKI_UA,
+      'Accept-Language': isZh ? 'zh-CN,zh;q=0.9' : 'en;q=0.9',
+    },
+    timeout: 15_000,
+    validateStatus: () => true,
+  })
+  const page = res.data as { title?: string, displaytitle?: string, description?: string, extract?: string, type?: string } | undefined
+  if (res.status !== 200 || !page?.extract || page.type === 'disambiguation')
+    return {}
+  const short = page.description?.trim()
+  const main = page.displaytitle?.match(/mw-page-title-main[^>]*>([^<]+)</)?.[1]
+  return {
+    title: main || page.title,
+    subtitle: [isZh ? '维基百科' : 'Wikipedia', short].filter(Boolean).join(' · '),
+    description: truncate(page.extract.replace(/\s+/g, ' ').replace(CJK_SPACE, '').trim(), 130),
+  }
+}
+
 async function openGraphMeta(url: string): Promise<Partial<ThinkingRef>> {
   const res = await axios.get(url, {
     headers: { 'User-Agent': UA, 'Accept-Language': 'zh-CN,zh;q=0.9' },
@@ -239,6 +320,8 @@ export async function resolveRefMeta(url: string, hint?: ThinkingRefType): Promi
     [/music\.163\.com$/, neteaseMeta],
     [/github\.com$/, githubMeta],
     [/tieba\.baidu\.com$/, tiebaMeta],
+    [/steampowered\.com$/, steamMeta],
+    [/wikipedia\.org$/, wikipediaMeta],
   ]
 
   const handler = handlers.find(([pattern]) => pattern.test(host))?.[1] ?? openGraphMeta

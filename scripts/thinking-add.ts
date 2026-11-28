@@ -6,7 +6,7 @@ import type { ThinkingEntry, ThinkingRef, ThinkingRefType } from './thinking-mer
 import { saveCover, saveDoubanFavicon } from './thinking-covers'
 import { resolveRefMeta } from './thinking-meta'
 
-const REF_TYPES: ThinkingRefType[] = ['watched', 'reading', 'quote', 'link', 'music', 'repo']
+const REF_TYPES: ThinkingRefType[] = ['watched', 'reading', 'played', 'link', 'music', 'repo']
 
 interface Options {
   text?: string
@@ -16,7 +16,6 @@ interface Options {
   subtitle?: string
   description?: string
   cover?: string
-  quote?: string
   time?: string
   fromFile?: string
   dryRun: boolean
@@ -29,19 +28,17 @@ const HELP = `用法：
   pnpm thinking:add "看了，挺好" --ref https://www.bilibili.com/video/BV1xx411c7mD
   pnpm thinking:add --ref https://movie.douban.com/subject/1291561/ --text "第一次看的时候没看懂"
   pnpm thinking:add --ref https://book.douban.com/subject/1084336/ --text "补读"
-  pnpm thinking:add "读到一句话" --type quote --quote "人不能两次踏进同一条河流"
   pnpm thinking:add --from-file notes.md
   pnpm thinking:add "补一条" --time "2026-11-01 21:30"
 
 参数：
   -t, --text <text>          正文，也可以直接当位置参数写在最后
   -r, --ref <url>            引用链接，会自动抓标题/封面/简介
-      --type <type>          watched | reading | quote | link | music | repo（默认按站点猜）
+      --type <type>          watched | reading | played | link | music | repo（默认按站点猜）
       --title <text>         覆盖抓到的标题
       --subtitle <text>      覆盖抓到的副标题
       --description <text>   覆盖抓到的一句话简介
       --cover <url>          覆盖抓到的封面
-      --quote <text>         引用的一段话（type=quote 时用）
   -d, --time <time>          指定时间（默认现在），如 "2026-11-01 21:30"
   -f, --from-file <path>     批量导入，用单独一行 --- 分隔条目
       --dry-run              只打印结果，不写文件
@@ -92,9 +89,6 @@ function parseArgs(argv: string[]): Options {
       case '--cover':
         options.cover = next()
         break
-      case '--quote':
-        options.quote = next()
-        break
       case '-d':
       case '--time':
         options.time = next()
@@ -140,13 +134,10 @@ async function buildEntry(options: Options, timestamp: string, preResolved?: Thi
         subtitle: options.subtitle ?? resolved.subtitle,
         description: options.description ?? resolved.description,
         cover: options.cover ?? resolved.cover,
-        quote: options.quote,
       }),
       ...(resolved.rating !== undefined ? { rating: resolved.rating } : {}),
       ...(resolved.stars !== undefined ? { stars: resolved.stars } : {}),
     }
-    if (entry.ref.quote && entry.ref.type !== 'quote')
-      entry.ref.type = 'quote'
     // 豆瓣的图（封面和图标）在博客里会被防盗链挡掉，存进仓库；别的站继续用外链
     if (!options.dryRun && /(?:^|\.)douban\.com/.test(entry.ref.url)) {
       await saveDoubanFavicon()
@@ -199,7 +190,7 @@ function parseBatch(content: string): Options[] {
 
     for (const line of lines) {
       if (!inBody) {
-        const match = line.match(/^(time|timestamp|ref|link|type|title|subtitle|description|cover|quote)\s*[:：]\s*(.+)$/i)
+        const match = line.match(/^(time|timestamp|ref|link|type|title|subtitle|description|cover)\s*[:：]\s*(.+)$/i)
         if (match) {
           const key = match[1].toLowerCase()
           const value = match[2].trim()
@@ -217,8 +208,6 @@ function parseBatch(content: string): Options[] {
             options.description = value
           else if (key === 'cover')
             options.cover = value
-          else if (key === 'quote')
-            options.quote = value
           continue
         }
         if (line.trim() === '')
@@ -238,7 +227,7 @@ function parseBatch(content: string): Options[] {
 const TYPE_LABELS: Record<ThinkingRefType, string> = {
   watched: '影视 / 动画',
   reading: '在读的书',
-  quote: '引用一段话',
+  played: '玩过的游戏',
   link: '普通链接',
   music: '音乐',
   repo: '代码仓库',
@@ -324,15 +313,6 @@ async function interactive(): Promise<{ options: Options, resolved?: ThinkingRef
     return null
   if (typeAnswer.type && typeAnswer.type !== fallback)
     options.type = typeAnswer.type as ThinkingRefType
-
-  if ((options.type ?? fallback) === 'quote') {
-    const quoteAnswer = await ask({ type: 'text', name: 'quote', message: '引用的一句话' })
-    if (!quoteAnswer)
-      return null
-    const quote = String(quoteAnswer.quote ?? '').trim()
-    if (quote)
-      options.quote = quote
-  }
 
   const timeAnswer = await ask({ type: 'text', name: 'time', message: '时间（回车用现在，如 2026-11-01 21:30）' })
   if (!timeAnswer)
