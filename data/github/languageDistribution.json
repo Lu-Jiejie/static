@@ -2,71 +2,71 @@
   "Rust": {
     "bytes": 191311,
     "color": "#dea584",
-    "percentage": 3.8287270504726494
+    "percentage": 3.826663893011589
   },
   "TypeScript": {
-    "bytes": 1841361,
+    "bytes": 1844055,
     "color": "#3178c6",
-    "percentage": 36.85135026415296
+    "percentage": 36.88537870392965
   },
   "PowerShell": {
     "bytes": 42585,
     "color": "#012456",
-    "percentage": 0.8522580585767561
-  },
-  "Java": {
-    "bytes": 78846,
-    "color": "#b07219",
-    "percentage": 1.5779532437840298
-  },
-  "Python": {
-    "bytes": 23115,
-    "color": "#3572A5",
-    "percentage": 0.462602912387031
-  },
-  "Shell": {
-    "bytes": 6191,
-    "color": "#89e051",
-    "percentage": 0.12390113046022536
-  },
-  "JavaScript": {
-    "bytes": 33379,
-    "color": "#f1e05a",
-    "percentage": 0.6680174178051789
-  },
-  "Dockerfile": {
-    "bytes": 435,
-    "color": "#384d54",
-    "percentage": 0.008705700492682608
-  },
-  "Vue": {
-    "bytes": 1314106,
-    "color": "#41b883",
-    "percentage": 26.299340808361315
-  },
-  "CSS": {
-    "bytes": 44312,
-    "color": "#663399",
-    "percentage": 0.8868206901879351
-  },
-  "HTML": {
-    "bytes": 8346,
-    "color": "#e34c26",
-    "percentage": 0.1670293708320208
-  },
-  "Lua": {
-    "bytes": 12577,
-    "color": "#000080",
-    "percentage": 0.2517048163137222
-  },
-  "Kotlin": {
-    "bytes": 1281569,
-    "color": "#A97BFF",
-    "percentage": 25.648174424613234
+    "percentage": 0.8517988086618048
   },
   "C#": {
     "bytes": 118593,
     "color": "#7355dd",
-    "percentage": 2.37341411156025
+    "percentage": 2.372135167679451
+  },
+  "Java": {
+    "bytes": 78846,
+    "color": "#b07219",
+    "percentage": 1.5771029439414972
+  },
+  "Python": {
+    "bytes": 23115,
+    "color": "#3572A5",
+    "percentage": 0.4623536330214305
+  },
+  "Shell": {
+    "bytes": 6191,
+    "color": "#89e051",
+    "percentage": 0.12383436478631521
+  },
+  "JavaScript": {
+    "bytes": 33379,
+    "color": "#f1e05a",
+    "percentage": 0.6676574482639986
+  },
+  "Dockerfile": {
+    "bytes": 435,
+    "color": "#384d54",
+    "percentage": 0.008701009317080781
+  },
+  "Vue": {
+    "bytes": 1314106,
+    "color": "#41b883",
+    "percentage": 26.285169079613237
+  },
+  "HTML": {
+    "bytes": 8346,
+    "color": "#e34c26",
+    "percentage": 0.1669393649663361
+  },
+  "CSS": {
+    "bytes": 44312,
+    "color": "#663399",
+    "percentage": 0.8863428157666289
+  },
+  "Kotlin": {
+    "bytes": 1281569,
+    "color": "#A97BFF",
+    "percentage": 25.634353585015862
+  },
+  "Lua": {
+    "bytes": 12577,
+    "color": "#000080",
+    "percentage": 0.2515691820251149
   }
 }
