@@ -1,5 +1,38 @@
 [
   {
+    "id": "465220450",
+    "type": "ReleaseEvent",
+    "repo": "localsend-daemon",
+    "isOrg": true,
+    "title": "v0.5.7",
+    "sha": "master",
+    "commit": "https://github.com/Lu-Jiejie/localsend-daemon/releases/tag/v0.5.7",
+    "created_at": 1796149701000,
+    "version": "0.5.7"
+  },
+  {
+    "id": "464853590",
+    "type": "ReleaseEvent",
+    "repo": "localsend-daemon",
+    "isOrg": true,
+    "title": "v0.5.6",
+    "sha": "master",
+    "commit": "https://github.com/Lu-Jiejie/localsend-daemon/releases/tag/v0.5.6",
+    "created_at": 1796133319000,
+    "version": "0.5.6"
+  },
+  {
+    "id": "464823600",
+    "type": "ReleaseEvent",
+    "repo": "localsend-daemon",
+    "isOrg": true,
+    "title": "v0.5.5",
+    "sha": "master",
+    "commit": "https://github.com/Lu-Jiejie/localsend-daemon/releases/tag/v0.5.5",
+    "created_at": 1796132132000,
+    "version": "0.5.5"
+  },
+  {
     "id": "464573046",
     "type": "ReleaseEvent",
     "repo": "localsend-daemon",
