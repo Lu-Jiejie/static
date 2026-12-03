@@ -1,77 +1,77 @@
 {
   "TypeScript": {
-    "bytes": 1904136,
+    "bytes": 1899659,
     "color": "#3178c6",
-    "percentage": 36.38046355793863
-  },
-  "Vue": {
-    "bytes": 1331986,
-    "color": "#41b883",
-    "percentage": 25.4489532957123
-  },
-  "CSS": {
-    "bytes": 47923,
-    "color": "#663399",
-    "percentage": 0.9156178734539407
-  },
-  "HTML": {
-    "bytes": 30566,
-    "color": "#e34c26",
-    "percentage": 0.5839946564278771
+    "percentage": 36.31386006675685
   },
   "JavaScript": {
     "bytes": 45344,
     "color": "#f1e05a",
-    "percentage": 0.8663434437304737
+    "percentage": 0.8667953937348877
   },
-  "Rust": {
-    "bytes": 191311,
-    "color": "#dea584",
-    "percentage": 3.6551920995836413
+  "Vue": {
+    "bytes": 1333448,
+    "color": "#41b883",
+    "percentage": 25.490176962442625
   },
-  "PowerShell": {
-    "bytes": 46884,
-    "color": "#012456",
-    "percentage": 0.8957667170046649
+  "HTML": {
+    "bytes": 30556,
+    "color": "#e34c26",
+    "percentage": 0.584108152147213
+  },
+  "CSS": {
+    "bytes": 48219,
+    "color": "#663399",
+    "percentage": 0.9217538613819369
   },
   "C#": {
     "bytes": 118593,
     "color": "#7355dd",
-    "percentage": 2.2658404203936144
-  },
-  "Kotlin": {
-    "bytes": 1281569,
-    "color": "#A97BFF",
-    "percentage": 24.485685004371458
+    "percentage": 2.267022453449222
   },
   "Go": {
     "bytes": 66956,
     "color": "#00ADD8",
-    "percentage": 1.2792627826926957
+    "percentage": 1.2799301425307237
   },
   "Shell": {
     "bytes": 32095,
     "color": "#89e051",
-    "percentage": 0.6132077634643955
+    "percentage": 0.6135276588285378
   },
   "Python": {
     "bytes": 44731,
     "color": "#3572A5",
-    "percentage": 0.854631452485617
+    "percentage": 0.8550772926330994
+  },
+  "PowerShell": {
+    "bytes": 46884,
+    "color": "#012456",
+    "percentage": 0.8962340164049593
   },
   "Dockerfile": {
     "bytes": 435,
     "color": "#384d54",
-    "percentage": 0.008311119398878705
+    "percentage": 0.008315455104857889
+  },
+  "Kotlin": {
+    "bytes": 1281569,
+    "color": "#A97BFF",
+    "percentage": 24.4984585822474
+  },
+  "Rust": {
+    "bytes": 191311,
+    "color": "#dea584",
+    "percentage": 3.6570989231390056
   },
   "Lua": {
     "bytes": 12577,
     "color": "#000080",
-    "percentage": 0.240296433746431
+    "percentage": 0.24042179046850037
   },
   "Java": {
     "bytes": 78846,
     "color": "#b07219",
-    "percentage": 1.5064333795953804
+    "percentage": 1.5072192487301728
   }
 }
