@@ -1,5 +1,113 @@
 [
   {
+    "name": "Lonely Christmas",
+    "artist": "陈奕迅",
+    "album": "4 A Change & Hits",
+    "pic": "http://p2.music.126.net/B6cuBgRI9-gav7sM_BzM9g==/95657511617311.jpg",
+    "id": 66938,
+    "url": "https://music.163.com/#/song?id=66938",
+    "score": 100
+  },
+  {
+    "name": "圣诞结",
+    "artist": "陈奕迅",
+    "album": "你的陈奕迅 国语精选",
+    "pic": "http://p2.music.126.net/m9cBIL-D3or61yMh9OPdqg==/82463372088816.jpg",
+    "id": 65355,
+    "url": "https://music.163.com/#/song?id=65355",
+    "score": 100
+  },
+  {
+    "name": "你要的全拿走",
+    "artist": "胡彦斌",
+    "album": "覅忒好",
+    "pic": "http://p2.music.126.net/mASak-Tv2UwVlqY6Czm4xg==/109951173981297286.jpg",
+    "id": 529668356,
+    "url": "https://music.163.com/#/song?id=529668356",
+    "score": 100
+  },
+  {
+    "name": "喜欢",
+    "artist": "阿肆",
+    "album": "喜欢",
+    "pic": "http://p2.music.126.net/OOJzEuUh90krY_PHXeWE7Q==/109951173049150195.jpg",
+    "id": 526464145,
+    "url": "https://music.163.com/#/song?id=526464145",
+    "score": 100
+  },
+  {
+    "name": "Departures ~Blessing~",
+    "artist": "EGOIST",
+    "album": "THEME SONGS COLLECTION",
+    "pic": "http://p2.music.126.net/iF9w8U6E5V2ky2Wy2iFU3Q==/6657542906651932.jpg",
+    "id": 498184,
+    "url": "https://music.163.com/#/song?id=498184",
+    "score": 100
+  },
+  {
+    "name": "林宥嘉",
+    "artist": "徐秉龙",
+    "album": "林宥嘉",
+    "pic": "http://p2.music.126.net/F-9fxXkcNezoImBJ6fU9qw==/109951162902970293.jpg",
+    "id": 472117541,
+    "url": "https://music.163.com/#/song?id=472117541",
+    "score": 100
+  },
+  {
+    "name": "遥不可及的你",
+    "artist": "花粥",
+    "album": "2017（一）",
+    "pic": "http://p2.music.126.net/_d88fVvtP17B-hV7z1lWzg==/109951162835476747.jpg",
+    "id": 450853439,
+    "url": "https://music.163.com/#/song?id=450853439",
+    "score": 100
+  },
+  {
+    "name": "雅俗共赏",
+    "artist": "许嵩",
+    "album": "青年晚报",
+    "pic": "http://p2.music.126.net/Wcs2dbukFx3TUWkRuxVCpw==/3431575794705764.jpg",
+    "id": 411214279,
+    "url": "https://music.163.com/#/song?id=411214279",
+    "score": 100
+  },
+  {
+    "name": "12.31",
+    "artist": "郑润泽",
+    "album": "12.31",
+    "pic": "http://p2.music.126.net/yXVhyEsDocNo9YUapxwaVA==/109951173311841082.jpg",
+    "id": 3388509025,
+    "url": "https://music.163.com/#/song?id=3388509025",
+    "score": 100
+  },
+  {
+    "name": "早到的u",
+    "artist": "Gareth.T",
+    "album": "THE PROTÉGÉ",
+    "pic": "http://p2.music.126.net/8GkbKvNxycBiSrKKOdnp-w==/109951172929965724.jpg",
+    "id": 3362088319,
+    "url": "https://music.163.com/#/song?id=3362088319",
+    "score": 100
+  },
+  {
+    "name": "苦的甜",
+    "artist": "moon tang",
+    "album": "苦的甜",
+    "pic": "http://p2.music.126.net/f3YGP2rNOqcM-tC-KazzFQ==/109951172560664060.jpg",
+    "id": 3337570918,
+    "url": "https://music.163.com/#/song?id=3337570918",
+    "score": 100
+  },
+  {
+    "name": "上次讲到",
+    "artist": "周柏豪",
+    "album": "WHITE",
+    "pic": "http://p2.music.126.net/rWrZeZbUKcI5xiptH2F3Ow==/109951165181031160.jpg",
+    "id": 31514960,
+    "url": "https://music.163.com/#/song?id=31514960",
+    "score": 100
+  },
+  {
     "name": "小白",
     "artist": "周柏豪",
     "album": "小白",
@@ -9,121 +117,13 @@
     "score": 100
   },
   {
-    "name": "Lonely Christmas",
-    "artist": "陈奕迅",
-    "album": "4 A Change & Hits",
-    "pic": "http://p2.music.126.net/B6cuBgRI9-gav7sM_BzM9g==/95657511617311.jpg",
-    "id": 66938,
-    "url": "https://music.163.com/#/song?id=66938",
-    "score": 25
-  },
-  {
-    "name": "圣诞结",
-    "artist": "陈奕迅",
-    "album": "你的陈奕迅 国语精选",
-    "pic": "http://p2.music.126.net/m9cBIL-D3or61yMh9OPdqg==/82463372088816.jpg",
-    "id": 65355,
-    "url": "https://music.163.com/#/song?id=65355",
-    "score": 25
-  },
-  {
-    "name": "你要的全拿走",
-    "artist": "胡彦斌",
-    "album": "覅忒好",
-    "pic": "http://p2.music.126.net/mASak-Tv2UwVlqY6Czm4xg==/109951173981297286.jpg",
-    "id": 529668356,
-    "url": "https://music.163.com/#/song?id=529668356",
-    "score": 25
-  },
-  {
-    "name": "喜欢",
-    "artist": "阿肆",
-    "album": "喜欢",
-    "pic": "http://p2.music.126.net/OOJzEuUh90krY_PHXeWE7Q==/109951173049150195.jpg",
-    "id": 526464145,
-    "url": "https://music.163.com/#/song?id=526464145",
-    "score": 25
-  },
-  {
-    "name": "Departures ~Blessing~",
-    "artist": "EGOIST",
-    "album": "THEME SONGS COLLECTION",
-    "pic": "http://p2.music.126.net/iF9w8U6E5V2ky2Wy2iFU3Q==/6657542906651932.jpg",
-    "id": 498184,
-    "url": "https://music.163.com/#/song?id=498184",
-    "score": 25
-  },
-  {
-    "name": "林宥嘉",
-    "artist": "徐秉龙",
-    "album": "林宥嘉",
-    "pic": "http://p2.music.126.net/F-9fxXkcNezoImBJ6fU9qw==/109951162902970293.jpg",
-    "id": 472117541,
-    "url": "https://music.163.com/#/song?id=472117541",
-    "score": 25
-  },
-  {
-    "name": "遥不可及的你",
-    "artist": "花粥",
-    "album": "2017（一）",
-    "pic": "http://p2.music.126.net/_d88fVvtP17B-hV7z1lWzg==/109951162835476747.jpg",
-    "id": 450853439,
-    "url": "https://music.163.com/#/song?id=450853439",
-    "score": 25
-  },
-  {
-    "name": "雅俗共赏",
-    "artist": "许嵩",
-    "album": "青年晚报",
-    "pic": "http://p2.music.126.net/Wcs2dbukFx3TUWkRuxVCpw==/3431575794705764.jpg",
-    "id": 411214279,
-    "url": "https://music.163.com/#/song?id=411214279",
-    "score": 25
-  },
-  {
-    "name": "12.31",
-    "artist": "郑润泽",
-    "album": "12.31",
-    "pic": "http://p2.music.126.net/yXVhyEsDocNo9YUapxwaVA==/109951173311841082.jpg",
-    "id": 3388509025,
-    "url": "https://music.163.com/#/song?id=3388509025",
-    "score": 25
-  },
-  {
-    "name": "早到的u",
-    "artist": "Gareth.T",
-    "album": "THE PROTÉGÉ",
-    "pic": "http://p2.music.126.net/8GkbKvNxycBiSrKKOdnp-w==/109951172929965724.jpg",
-    "id": 3362088319,
-    "url": "https://music.163.com/#/song?id=3362088319",
-    "score": 25
-  },
-  {
-    "name": "苦的甜",
-    "artist": "moon tang",
-    "album": "苦的甜",
-    "pic": "http://p2.music.126.net/f3YGP2rNOqcM-tC-KazzFQ==/109951172560664060.jpg",
-    "id": 3337570918,
-    "url": "https://music.163.com/#/song?id=3337570918",
-    "score": 25
-  },
-  {
-    "name": "上次讲到",
-    "artist": "周柏豪",
-    "album": "WHITE",
-    "pic": "http://p2.music.126.net/rWrZeZbUKcI5xiptH2F3Ow==/109951165181031160.jpg",
-    "id": 31514960,
-    "url": "https://music.163.com/#/song?id=31514960",
-    "score": 25
-  },
-  {
     "name": "告白 (V.O. Version)",
     "artist": "吴雨霏/周柏豪",
     "album": "My January",
     "pic": "http://p2.music.126.net/HROLnLWD8FHvodA1u1okJg==/109951172846616882.jpg",
     "id": 298089,
     "url": "https://music.163.com/#/song?id=298089",
-    "score": 25
+    "score": 100
   },
   {
     "name": "日落日出",
@@ -132,7 +132,7 @@
     "pic": "http://p2.music.126.net/DgAUbJXYMoFu6FMHmbde8w==/109951164084482838.jpg",
     "id": 29379550,
     "url": "https://music.163.com/#/song?id=29379550",
-    "score": 25
+    "score": 100
   },
   {
     "name": "还记得",
@@ -141,7 +141,7 @@
     "pic": "http://p2.music.126.net/DgAUbJXYMoFu6FMHmbde8w==/109951164084482838.jpg",
     "id": 29379544,
     "url": "https://music.163.com/#/song?id=29379544",
-    "score": 25
+    "score": 100
   },
   {
     "name": "习惯失恋",
@@ -150,7 +150,7 @@
     "pic": "http://p2.music.126.net/Mpy1m_7kwIsWmz3362G73g==/109951170708296615.jpg",
     "id": 288075,
     "url": "https://music.163.com/#/song?id=288075",
-    "score": 25
+    "score": 100
   },
   {
     "name": "染缸",
@@ -159,7 +159,7 @@
     "pic": "http://p2.music.126.net/VHBtksGThfdIUwRhuLv4Ow==/109951170522384543.jpg",
     "id": 2676001035,
     "url": "https://music.163.com/#/song?id=2676001035",
-    "score": 25
+    "score": 100
   },
   {
     "name": "无力挽回",
@@ -168,7 +168,7 @@
     "pic": "http://p2.music.126.net/7gFA6FJEuJkiYT2mUzIflw==/18152936974974588.jpg",
     "id": 26304079,
     "url": "https://music.163.com/#/song?id=26304079",
-    "score": 25
+    "score": 100
   },
   {
     "name": "浪漫主义",
@@ -177,7 +177,7 @@
     "pic": "http://p2.music.126.net/lFFiY-jvO1ENHtK2bZ6eUw==/109951166531420475.jpg",
     "id": 1887917182,
     "url": "https://music.163.com/#/song?id=1887917182",
-    "score": 25
+    "score": 100
   },
   {
     "name": "OverThink",
@@ -186,7 +186,7 @@
     "pic": "http://p2.music.126.net/KxYD--qgnIcBPNdhcMgWbg==/109951166300077670.jpg",
     "id": 1842951635,
     "url": "https://music.163.com/#/song?id=1842951635",
-    "score": 25
+    "score": 100
   },
   {
     "name": "素颜",
@@ -195,7 +195,7 @@
     "pic": "http://p2.music.126.net/t3ogpTd1bIJpwokhkpBtwQ==/109951169829246225.jpg",
     "id": 167827,
     "url": "https://music.163.com/#/song?id=167827",
-    "score": 25
+    "score": 100
   },
   {
     "name": "某年某月某天",
@@ -204,7 +204,7 @@
     "pic": "http://p2.music.126.net/CTFzb4yty-5hlCFTWX-Ybw==/109951165054989345.jpg",
     "id": 1454723856,
     "url": "https://music.163.com/#/song?id=1454723856",
-    "score": 25
+    "score": 100
   },
   {
     "name": "有些",
@@ -213,7 +213,7 @@
     "pic": "http://p2.music.126.net/8DkTnzi7jdjWGYl4qbwLCg==/109951164517295956.jpg",
     "id": 1406649619,
     "url": "https://music.163.com/#/song?id=1406649619",
-    "score": 25
+    "score": 100
   },
   {
     "name": "有我呢",
@@ -222,7 +222,7 @@
     "pic": "http://p2.music.126.net/v_Xh_oLlkrW8Ptp1f6EAmQ==/109951173774936819.jpg",
     "id": 1400259397,
     "url": "https://music.163.com/#/song?id=1400259397",
-    "score": 25
+    "score": 100
   },
   {
     "name": "于是",
@@ -231,7 +231,7 @@
     "pic": "http://p2.music.126.net/PEGvmO3OqgGOkx4m9qxAJA==/109951163478499713.jpg",
     "id": 1303464858,
     "url": "https://music.163.com/#/song?id=1303464858",
-    "score": 25
+    "score": 100
   },
   {
     "name": "烟雨行舟（原唱：伦桑）",
@@ -240,7 +240,7 @@
     "pic": "http://p2.music.126.net/HrOpexiLddSG7wKsPYq-gQ==/109951167056907210.jpg",
     "id": 1301884692,
     "url": "https://music.163.com/#/song?id=1301884692",
-    "score": 25
+    "score": 100
   },
   {
     "name": "心事",
@@ -249,15 +249,6 @@
     "pic": "http://p2.music.126.net/FGQr36EANg8vJKrUcIfJPA==/109951166092379466.jpg",
     "id": 1294899029,
     "url": "https://music.163.com/#/song?id=1294899029",
-    "score": 25
-  },
-  {
-    "name": "七友",
-    "artist": "梁汉文",
-    "album": "梁汉文集",
-    "pic": "http://p2.music.126.net/Bl_xdJtNTcp4RDdI5huaZA==/6632254138820634.jpg",
-    "id": 118261,
-    "url": "https://music.163.com/#/song?id=118261",
-    "score": 25
+    "score": 100
   }
 ]
