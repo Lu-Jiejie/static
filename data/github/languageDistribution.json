@@ -1,13 +1,13 @@
 {
-  "Vue": {
-    "bytes": 1330708,
-    "color": "#41b883",
-    "percentage": 25.409699584190054
-  },
   "TypeScript": {
     "bytes": 1908184,
     "color": "#3178c6",
     "percentage": 36.43653017142613
+  },
+  "Vue": {
+    "bytes": 1330708,
+    "color": "#41b883",
+    "percentage": 25.409699584190054
   },
   "CSS": {
     "bytes": 48219,
@@ -24,45 +24,40 @@
     "color": "#f1e05a",
     "percentage": 0.8658378982808504
   },
-  "PowerShell": {
-    "bytes": 46884,
-    "color": "#012456",
-    "percentage": 0.8952440019186528
-  },
-  "Rust": {
-    "bytes": 191311,
-    "color": "#dea584",
-    "percentage": 3.6530591513322106
-  },
-  "Kotlin": {
-    "bytes": 1281569,
-    "color": "#A97BFF",
-    "percentage": 24.471396644801764
-  },
-  "Dockerfile": {
-    "bytes": 435,
-    "color": "#384d54",
-    "percentage": 0.008306269534054559
-  },
-  "Java": {
-    "bytes": 78846,
-    "color": "#b07219",
-    "percentage": 1.505554316510496
-  },
-  "Python": {
-    "bytes": 44731,
-    "color": "#3572A5",
-    "percentage": 0.8541327414432057
+  "Go": {
+    "bytes": 66956,
+    "color": "#00ADD8",
+    "percentage": 1.2785162825796714
   },
   "Shell": {
     "bytes": 32095,
     "color": "#89e051",
     "percentage": 0.6128499326332898
   },
-  "Go": {
-    "bytes": 66956,
-    "color": "#00ADD8",
-    "percentage": 1.2785162825796714
+  "Python": {
+    "bytes": 44731,
+    "color": "#3572A5",
+    "percentage": 0.8541327414432057
+  },
+  "PowerShell": {
+    "bytes": 46884,
+    "color": "#012456",
+    "percentage": 0.8952440019186528
+  },
+  "Java": {
+    "bytes": 78846,
+    "color": "#b07219",
+    "percentage": 1.505554316510496
+  },
+  "Rust": {
+    "bytes": 191311,
+    "color": "#dea584",
+    "percentage": 3.6530591513322106
+  },
+  "Dockerfile": {
+    "bytes": 435,
+    "color": "#384d54",
+    "percentage": 0.008306269534054559
   },
   "C#": {
     "bytes": 118593,
@@ -73,5 +68,10 @@
     "bytes": 12577,
     "color": "#000080",
     "percentage": 0.24015621133288317
+  },
+  "Kotlin": {
+    "bytes": 1281569,
+    "color": "#A97BFF",
+    "percentage": 24.471396644801764
   }
 }
