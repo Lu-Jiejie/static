@@ -1,23 +1,8 @@
 {
-  "Vue": {
-    "bytes": 1330708,
-    "color": "#41b883",
-    "percentage": 25.409699584190054
-  },
   "TypeScript": {
     "bytes": 1908184,
     "color": "#3178c6",
     "percentage": 36.43653017142613
-  },
-  "HTML": {
-    "bytes": 30556,
-    "color": "#e34c26",
-    "percentage": 0.5834629238679796
-  },
-  "CSS": {
-    "bytes": 48219,
-    "color": "#663399",
-    "percentage": 0.9207356566955788
   },
   "JavaScript": {
     "bytes": 45344,
@@ -34,6 +19,26 @@
     "color": "#384d54",
     "percentage": 0.008306269534054559
   },
+  "Vue": {
+    "bytes": 1330708,
+    "color": "#41b883",
+    "percentage": 25.409699584190054
+  },
+  "CSS": {
+    "bytes": 48219,
+    "color": "#663399",
+    "percentage": 0.9207356566955788
+  },
+  "HTML": {
+    "bytes": 30556,
+    "color": "#e34c26",
+    "percentage": 0.5834629238679796
+  },
+  "Lua": {
+    "bytes": 12577,
+    "color": "#000080",
+    "percentage": 0.24015621133288317
+  },
   "Java": {
     "bytes": 78846,
     "color": "#b07219",
@@ -49,21 +54,6 @@
     "color": "#89e051",
     "percentage": 0.6128499326332898
   },
-  "Rust": {
-    "bytes": 191311,
-    "color": "#dea584",
-    "percentage": 3.6530591513322106
-  },
-  "Lua": {
-    "bytes": 12577,
-    "color": "#000080",
-    "percentage": 0.24015621133288317
-  },
-  "Go": {
-    "bytes": 66956,
-    "color": "#00ADD8",
-    "percentage": 1.2785162825796714
-  },
   "C#": {
     "bytes": 118593,
     "color": "#7355dd",
@@ -73,5 +63,15 @@
     "bytes": 1281569,
     "color": "#A97BFF",
     "percentage": 24.471396644801764
+  },
+  "Go": {
+    "bytes": 66956,
+    "color": "#00ADD8",
+    "percentage": 1.2785162825796714
+  },
+  "Rust": {
+    "bytes": 191311,
+    "color": "#dea584",
+    "percentage": 3.6530591513322106
   }
 }
