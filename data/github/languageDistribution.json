@@ -24,21 +24,6 @@
     "color": "#f1e05a",
     "percentage": 0.8658378982808504
   },
-  "C#": {
-    "bytes": 118593,
-    "color": "#7355dd",
-    "percentage": 2.2645182134531776
-  },
-  "PowerShell": {
-    "bytes": 46884,
-    "color": "#012456",
-    "percentage": 0.8952440019186528
-  },
-  "Dockerfile": {
-    "bytes": 435,
-    "color": "#384d54",
-    "percentage": 0.008306269534054559
-  },
   "Go": {
     "bytes": 66956,
     "color": "#00ADD8",
@@ -54,10 +39,25 @@
     "color": "#3572A5",
     "percentage": 0.8541327414432057
   },
+  "PowerShell": {
+    "bytes": 46884,
+    "color": "#012456",
+    "percentage": 0.8952440019186528
+  },
+  "C#": {
+    "bytes": 118593,
+    "color": "#7355dd",
+    "percentage": 2.2645182134531776
+  },
   "Java": {
     "bytes": 78846,
     "color": "#b07219",
     "percentage": 1.505554316510496
+  },
+  "Dockerfile": {
+    "bytes": 435,
+    "color": "#384d54",
+    "percentage": 0.008306269534054559
   },
   "Kotlin": {
     "bytes": 1281569,
