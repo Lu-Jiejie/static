@@ -1,77 +1,77 @@
 {
   "Vue": {
-    "bytes": 1330708,
+    "bytes": 1330993,
     "color": "#41b883",
-    "percentage": 25.409699584190054
+    "percentage": 25.133039640922316
   },
   "TypeScript": {
-    "bytes": 1908184,
+    "bytes": 1910259,
     "color": "#3178c6",
-    "percentage": 36.43653017142613
+    "percentage": 36.071275484866284
   },
   "HTML": {
     "bytes": 30556,
     "color": "#e34c26",
-    "percentage": 0.5834629238679796
+    "percentage": 0.5769866252249428
   },
   "CSS": {
     "bytes": 48219,
     "color": "#663399",
-    "percentage": 0.9207356566955788
+    "percentage": 0.9105157115369
   },
   "JavaScript": {
-    "bytes": 45344,
+    "bytes": 45602,
     "color": "#f1e05a",
-    "percentage": 0.8658378982808504
-  },
-  "Go": {
-    "bytes": 66956,
-    "color": "#00ADD8",
-    "percentage": 1.2785162825796714
-  },
-  "Shell": {
-    "bytes": 32095,
-    "color": "#89e051",
-    "percentage": 0.6128499326332898
-  },
-  "Python": {
-    "bytes": 44731,
-    "color": "#3572A5",
-    "percentage": 0.8541327414432057
-  },
-  "PowerShell": {
-    "bytes": 46884,
-    "color": "#012456",
-    "percentage": 0.8952440019186528
-  },
-  "C#": {
-    "bytes": 118593,
-    "color": "#7355dd",
-    "percentage": 2.2645182134531776
-  },
-  "Java": {
-    "bytes": 78846,
-    "color": "#b07219",
-    "percentage": 1.505554316510496
-  },
-  "Dockerfile": {
-    "bytes": 435,
-    "color": "#384d54",
-    "percentage": 0.008306269534054559
-  },
-  "Kotlin": {
-    "bytes": 1281569,
-    "color": "#A97BFF",
-    "percentage": 24.471396644801764
-  },
-  "Lua": {
-    "bytes": 12577,
-    "color": "#000080",
-    "percentage": 0.24015621133288317
+    "percentage": 0.8610990994733553
   },
   "Rust": {
     "bytes": 191311,
     "color": "#dea584",
-    "percentage": 3.6530591513322106
+    "percentage": 3.6125110701141847
+  },
+  "PowerShell": {
+    "bytes": 102268,
+    "color": "#012456",
+    "percentage": 1.9311188698947652
+  },
+  "Lua": {
+    "bytes": 12577,
+    "color": "#000080",
+    "percentage": 0.23749053493435351
+  },
+  "Java": {
+    "bytes": 78846,
+    "color": "#b07219",
+    "percentage": 1.488843024364637
+  },
+  "Python": {
+    "bytes": 45511,
+    "color": "#3572A5",
+    "percentage": 0.8593807533909011
+  },
+  "Kotlin": {
+    "bytes": 1281569,
+    "color": "#A97BFF",
+    "percentage": 24.199770005985886
+  },
+  "Go": {
+    "bytes": 66956,
+    "color": "#00ADD8",
+    "percentage": 1.2643250582066132
+  },
+  "Shell": {
+    "bytes": 32095,
+    "color": "#89e051",
+    "percentage": 0.6060474452347997
+  },
+  "Dockerfile": {
+    "bytes": 435,
+    "color": "#384d54",
+    "percentage": 0.00821407193261062
+  },
+  "C#": {
+    "bytes": 118593,
+    "color": "#7355dd",
+    "percentage": 2.239382603917451
   }
 }
