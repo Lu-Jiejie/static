@@ -24,11 +24,6 @@
     "color": "#f1e05a",
     "percentage": 0.8610990994733553
   },
-  "PowerShell": {
-    "bytes": 102268,
-    "color": "#012456",
-    "percentage": 1.9311188698947652
-  },
   "Go": {
     "bytes": 66956,
     "color": "#00ADD8",
@@ -44,10 +39,10 @@
     "color": "#3572A5",
     "percentage": 0.8593807533909011
   },
-  "Dockerfile": {
-    "bytes": 435,
-    "color": "#384d54",
-    "percentage": 0.00821407193261062
+  "PowerShell": {
+    "bytes": 102268,
+    "color": "#012456",
+    "percentage": 1.9311188698947652
   },
   "Rust": {
     "bytes": 191311,
@@ -59,15 +54,20 @@
     "color": "#b07219",
     "percentage": 1.488843024364637
   },
+  "C#": {
+    "bytes": 118593,
+    "color": "#7355dd",
+    "percentage": 2.239382603917451
+  },
   "Kotlin": {
     "bytes": 1281569,
     "color": "#A97BFF",
     "percentage": 24.199770005985886
   },
-  "C#": {
-    "bytes": 118593,
-    "color": "#7355dd",
-    "percentage": 2.239382603917451
+  "Dockerfile": {
+    "bytes": 435,
+    "color": "#384d54",
+    "percentage": 0.00821407193261062
   },
   "Lua": {
     "bytes": 12577,
