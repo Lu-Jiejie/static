@@ -1,21 +1,30 @@
 [
   {
-    "name": "葡萄成熟时",
-    "artist": "陈奕迅",
-    "album": "U87",
-    "pic": "http://p1.music.126.net/UukiNR8lg1HCRfRWWX9yLw==/109951174436590218.jpg",
-    "id": 66285,
-    "url": "https://music.163.com/#/song?id=66285",
-    "score": 100
-  },
-  {
     "name": "圣诞结",
     "artist": "陈奕迅",
     "album": "你的陈奕迅 国语精选",
     "pic": "http://p1.music.126.net/m9cBIL-D3or61yMh9OPdqg==/82463372088816.jpg",
     "id": 65355,
     "url": "https://music.163.com/#/song?id=65355",
-    "score": 80
+    "score": 100
+  },
+  {
+    "name": "葡萄成熟时",
+    "artist": "陈奕迅",
+    "album": "U87",
+    "pic": "http://p1.music.126.net/UukiNR8lg1HCRfRWWX9yLw==/109951174436590218.jpg",
+    "id": 66285,
+    "url": "https://music.163.com/#/song?id=66285",
+    "score": 83
+  },
+  {
+    "name": "麦恩莉",
+    "artist": "方大同",
+    "album": "回到未来",
+    "pic": "http://p1.music.126.net/8I4zvpNSsj--wGNg-mE2kw==/109951168870428045.jpg",
+    "id": 25648006,
+    "url": "https://music.163.com/#/song?id=25648006",
+    "score": 66
   },
   {
     "name": "左转灯 (1000 Times +1)(live)",
@@ -24,6 +33,6 @@
     "pic": "http://p1.music.126.net/b0ESPn1IhiOTnRS0Er7Daw==/109951172418600908.jpg",
     "id": 3327859061,
     "url": "https://music.163.com/#/song?id=3327859061",
-    "score": 20
+    "score": 16
   }
 ]
